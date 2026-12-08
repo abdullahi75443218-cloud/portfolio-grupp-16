@@ -1,0 +1,151 @@
+/* =========================================================
+   css/style.css – UTSEENDE
+   CSS använder BARA klasser (BEM). Aldrig id, data-js-* eller taggnamn.
+   Reglerna får vara tomma enligt uppgiften.
+   Block = komponent, block__element = del av den, --modifier = variant.
+   ========================================================= */
+
+/* BLOCK: skip-link – hopplänken. Döljs tills man trycker Tab (WCAG 2.4.1 och 2.4.7) */
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 10px; top: 10px; outline: 3px solid #1565c0; }
+
+/* BLOCK: site-header – sidhuvudet */
+.site-header { }
+.site-header__name { }
+
+/* BLOCK: main-nav – huvudmenyn */
+.main-nav { }
+.main-nav__toggle { }
+.main-nav__list { }
+.main-nav__item { }
+.main-nav__link { }
+.main-nav__link--active { }   /* MODIFIER: aktuell sida */
+
+/* BLOCK: about – Om mig */
+.about { }
+.about__title { }
+.about__intro { }
+.about__figure { }
+.about__image { }
+.about__caption { }
+.about__section { }
+.about__subtitle { }
+.about__text { }
+.about__list { }
+.about__item { }
+
+/* BLOCK: skills – Kompetenser */
+.skills { }
+.skills__title { }
+.skills__intro { }
+.skills__section { }
+.skills__subtitle { }
+.skills__list { }
+.skills__item { }
+
+/* BLOCK: skills-table – tabellen över kompetenser */
+.skills-table { }
+.skills-table__caption { }
+.skills-table__heading { }
+.skills-table__cell { }
+
+/* BLOCK: projects – Projekt */
+.projects { }
+.projects__title { }
+.projects__intro { }
+
+/* BLOCK: project-card – ett projektkort */
+.project-card { }
+.project-card--featured { }   /* MODIFIER: utvalt projekt */
+.project-card__title { }
+.project-card__badge { }
+.project-card__image { }
+.project-card__text { }
+.project-card__action { }
+.project-card__details { }
+.project-card__link { }
+
+/* BLOCK: resume – Utbildning och erfarenhet */
+.resume { }
+.resume__title { }
+.resume__section { }
+.resume__subtitle { }
+
+/* BLOCK: timeline – en lista med händelser i tidsordning */
+.timeline { }
+.timeline__item { }
+.timeline__title { }
+.timeline__date { }
+.timeline__text { }
+
+/* BLOCK: references – Referenser */
+.references { }
+.references__title { }
+.references__intro { }
+
+/* BLOCK: reference-card – ett omdöme */
+.reference-card { }
+.reference-card__title { }
+.reference-card__quote { }
+.reference-card__author { }
+
+/* BLOCK: contact – Kontakt */
+.contact { }
+.contact__title { }
+
+/* BLOCK: contact-links – kontaktlänkar */
+.contact-links { }
+.contact-links__title { }
+.contact-links__list { }
+.contact-links__item { }
+.contact-links__link { }
+
+/* BLOCK: contact-form – kontaktformuläret */
+.contact-form { }
+.contact-form__title { }
+.contact-form__form { }
+.contact-form__field { }
+.contact-form__label { }
+.contact-form__input { }
+.contact-form__input--large { }   /* MODIFIER: högre textruta */
+.contact-form__fieldset { }
+.contact-form__legend { }
+.contact-form__option { }
+.contact-form__counter { }
+.contact-form__submit { }
+
+/* BLOCK: thank-you – svaret i tack.php */
+.thank-you { }
+.thank-you__title { }
+.thank-you__text { }
+.thank-you__link { }
+
+/* BLOCK: site-footer – sidfoten */
+.site-footer { }
+.site-footer__address { }
+.site-footer__link { }
+.site-footer__action { }
+.site-footer__status { }
+.site-footer__copyright { }
+
+/* =========================================================
+   Klickytor minst 24 x 24 px (WCAG 2.5.8 Target Size)
+   Gäller alla länkar och knappar på sidorna.
+   ========================================================= */
+.main-nav__link,
+.site-footer__link,
+.contact-links__link,
+.project-card__link,
+.thank-you__link {
+    display: inline-block;
+    min-height: 24px;
+    padding: 4px 0;
+}
+
+.main-nav__toggle,
+.site-footer__action,
+.project-card__action,
+.contact-form__submit {
+    min-height: 24px;
+    padding: 4px 8px;
+}
