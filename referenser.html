@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referenser – Ms Y, blivande UX-designer</title>
+    <meta name="description" content="Läs vad en tidigare chef och en kursledare säger om Ms Y som kollega och designer.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehållet</a>
+
+    <header class="site-header">
+        <p class="site-header__name">Ms Y</p>
+
+        <!-- JS: När man klickar på Meny ska menylistan visas eller döljas (mobil).
+             ACTION: toggle-menu, DATA: data-menu-name, TARGET: nav-list -->
+        <button type="button" class="main-nav__toggle"
+                aria-expanded="true" aria-controls="nav-list"
+                data-js-action="toggle-menu"
+                data-menu-name="main">
+            Meny
+        </button>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+            <ul class="main-nav__list" id="nav-list" data-js-target="nav-list">
+                <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="projekt.html">Projekt</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+                <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="referenser.html" aria-current="page">Referenser</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="references">
+        <h1 class="references__title">Referenser</h1>
+        <p class="references__intro">Så här beskriver personer jag har arbetat och studerat med mig.</p>
+
+        <article class="reference-card">
+            <h2 class="reference-card__title">Omdöme från tidigare chef</h2>
+            <blockquote class="reference-card__quote">
+                <p>Ms Y har ett öga för detaljer och märker direkt när något inte fungerar för brukarna. Hon kom ofta med förslag som gjorde vardagen enklare för alla.</p>
+            </blockquote>
+            <p class="reference-card__author">Karin Ek, enhetschef</p>
+        </article>
+
+        <article class="reference-card">
+            <h2 class="reference-card__title">Omdöme från kursledare</h2>
+            <blockquote class="reference-card__quote">
+                <p>Ms Y ställer de frågor som andra inte tänker på. Hennes projekt är alltid testade på riktiga användare.</p>
+            </blockquote>
+            <p class="reference-card__author">Johan Lund, kursledare</p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <address class="site-footer__address">
+            Ms Y<br>
+            <a class="site-footer__link" href="mailto:ms.y@example.com">ms.y@example.com</a><br>
+            <a class="site-footer__link" href="https://github.com">Ms Y på GitHub</a><br>
+            <a class="site-footer__link" href="https://www.linkedin.com">Ms Y på LinkedIn</a>
+        </address>
+
+        <!-- JS: När man klickar på knappen ska e-postadressen kopieras.
+             ACTION: copy-email, DATA: data-email, TARGET: copy-status -->
+        <button type="button" class="site-footer__action"
+                data-js-action="copy-email"
+                data-email="ms.y@example.com">
+            Kopiera e-postadressen
+        </button>
+        <p class="site-footer__status" data-js-target="copy-status" aria-live="polite"></p>
+
+        <p class="site-footer__copyright">© 2026 Ms Y</p>
+    </footer>
+</body>
+</html>
