@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt – Ms X, webbutvecklare</title>
+    <meta name="description" content="Se projekten som Ms X har byggt med HTML, CSS och PHP.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehållet</a>
+
+    <header class="site-header">
+        <p class="site-header__name">Ms X</p>
+
+        <!-- JS: Knappen visar och döljer menyn på mobilen.
+             ACTION: toggle-menu (vad ska hända)
+             DATA: data-menu-name="main" (vilken meny)
+             TARGET: listan med data-js-target="nav-list" (var det syns) -->
+        <button type="button" class="main-nav__toggle" aria-expanded="true" aria-controls="nav-list"
+                data-js-action="toggle-menu" data-menu-name="main">
+            Meny
+        </button>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+            <ul class="main-nav__list" id="nav-list" data-js-target="nav-list">
+                <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+                <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="projekt.html" aria-current="page">Projekt</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="referenser.html">Referenser</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="projects">
+        <h1 class="projects__title">Mina projekt</h1>
+        <p class="projects__intro">Här är några av projekten jag har byggt under min första termin. I alla projekt har jag tänkt på att sidan ska gå att använda med både mus och tangentbord.</p>
+
+        <!-- Varje projekt kan stå på egen hand = article -->
+        <article class="project-card project-card--featured">
+            <h2 class="project-card__title">Matblogg med säsongsrecept</h2>
+            <p class="project-card__badge">Utvalt projekt</p>
+            <img class="project-card__image" src="images/projekt1.jpg"
+                 alt="Grönsaker, svamp, tomater och kryddburkar utlagda på ett träbord"
+                 width="600" height="400">
+            <p class="project-card__text">En matblogg där varje inlägg handlar om en råvara som är i säsong. Varje inlägg har en bild, en kort text om råvaran och ett recept med ingredienser och steg.</p>
+
+            <!-- JS: När man klickar ska mer information om projektet visas eller döljas.
+                 ACTION: toggle-details, DATA: data-project-id, TARGET: project-details -->
+            <button type="button" class="project-card__action" aria-expanded="false" aria-controls="details-1"
+                    data-js-action="toggle-details" data-project-id="1">
+                Visa mer om matbloggen
+            </button>
+            <p class="project-card__details" id="details-1" data-js-target="project-details" hidden>
+                Bloggen är byggd i HTML och CSS. Jag lärde mig att skriva bra alt-texter till bilder och att dela upp långa texter med tydliga rubriker.
+            </p>
+
+            <a class="project-card__link" href="https://github.com/abdullahi75443218-cloud">Fler av mina projekt på GitHub</a>
+        </article>
+
+        <article class="project-card">
+            <h2 class="project-card__title">Bokningsformulär för en frisörsalong</h2>
+            <p class="project-card__text">Ett formulär där kunden väljer behandling, dag och tid och skickar sin bokning. Servern svarar sedan med en sammanfattning av bokningen.</p>
+
+            <!-- JS: När man klickar ska mer information om projektet visas eller döljas.
+                 ACTION: toggle-details, DATA: data-project-id, TARGET: project-details -->
+            <button type="button" class="project-card__action" aria-expanded="false" aria-controls="details-2"
+                    data-js-action="toggle-details" data-project-id="2">
+                Visa mer om bokningsformuläret
+            </button>
+            <p class="project-card__details" id="details-2" data-js-target="project-details" hidden>
+                Formuläret är byggt med PHP. Jag lärde mig att koppla varje fält till en label och att läsa formulärdata med $_POST på ett säkert sätt med htmlspecialchars().
+            </p>
+
+            <a class="project-card__link" href="https://github.com/abdullahi75443218-cloud">Fler av mina projekt på GitHub</a>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <address class="site-footer__address">
+            Ms X<br>
+            <a class="site-footer__link" href="mailto:ms.x@example.com">ms.x@example.com</a><br>
+            <a class="site-footer__link" href="https://github.com/abdullahi75443218-cloud/portfolio-grupp-16">Koden till portfolion på GitHub</a><br>
+            <a class="site-footer__link" href="https://www.linkedin.com">Ms X på LinkedIn</a>
+        </address>
+
+        <!-- JS: När man klickar på knappen ska e-postadressen kopieras.
+             ACTION: copy-email, DATA: data-email, TARGET: copy-status -->
+        <button type="button" class="site-footer__action" data-js-action="copy-email" data-email="ms.x@example.com">
+            Kopiera e-postadressen
+        </button>
+        <p class="site-footer__status" data-js-target="copy-status" aria-live="polite"></p>
+
+        <p class="site-footer__copyright">© 2026 Ms X</p>
+    </footer>
+</body>
+</html>
