@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Utbildning och erfarenhet – Ms Y, blivande UX-designer</title>
-    <meta name="description" content="Läs om utbildningen och arbetslivserfarenheten som Ms Y har inom webbutveckling och vård.">
+    <title>Utbildning och erfarenhet – Ms X, webbutvecklare</title>
+    <meta name="description" content="Läs om utbildningen och arbetslivserfarenheten som Ms X har inom webbutveckling och kundtjänst.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -12,14 +12,14 @@
     <a href="#main-content" class="skip-link">Hoppa till huvudinnehållet</a>
 
     <header class="site-header">
-        <p class="site-header__name">Ms Y</p>
+        <p class="site-header__name">Ms X</p>
 
-        <!-- JS: När man klickar på Meny ska menylistan visas eller döljas (mobil).
-             ACTION: toggle-menu, DATA: data-menu-name, TARGET: nav-list -->
-        <button type="button" class="main-nav__toggle"
-                aria-expanded="true" aria-controls="nav-list"
-                data-js-action="toggle-menu"
-                data-menu-name="main">
+        <!-- JS: Knappen visar och döljer menyn på mobilen.
+             ACTION: toggle-menu (vad ska hända)
+             DATA: data-menu-name="main" (vilken meny)
+             TARGET: listan med data-js-target="nav-list" (var det syns) -->
+        <button type="button" class="main-nav__toggle" aria-expanded="true" aria-controls="nav-list"
+                data-js-action="toggle-menu" data-menu-name="main">
             Meny
         </button>
 
@@ -42,14 +42,14 @@
             <h2 class="resume__subtitle" id="education-title">Utbildning</h2>
             <ol class="timeline">
                 <li class="timeline__item">
-                    <h3 class="timeline__title">Webbutveckling, distans</h3>
+                    <h3 class="timeline__title">Webbutveckling, Högskolan Dalarna</h3>
                     <p class="timeline__date"><time datetime="2026">2026</time>–<time datetime="2029">2029</time></p>
-                    <p class="timeline__text">Jag läser HTML, CSS, JavaScript och tillgänglighet.</p>
+                    <p class="timeline__text">Jag läser HTML, CSS, JavaScript och PHP och lär mig hur man bygger webbplatser som fungerar för alla användare.</p>
                 </li>
                 <li class="timeline__item">
-                    <h3 class="timeline__title">Vård- och omsorgsprogrammet, gymnasiet</h3>
-                    <p class="timeline__date"><time datetime="2014">2014</time>–<time datetime="2017">2017</time></p>
-                    <p class="timeline__text">Gav mig grunden i att bemöta människor med olika behov.</p>
+                    <h3 class="timeline__title">Samhällsvetenskapsprogrammet, gymnasiet i Borlänge</h3>
+                    <p class="timeline__date"><time datetime="2019">2019</time>–<time datetime="2022">2022</time></p>
+                    <p class="timeline__text">Jag läste samhällskunskap, svenska och engelska, och i ett projektarbete gjorde jag min första enkla hemsida.</p>
                 </li>
             </ol>
         </section>
@@ -58,14 +58,14 @@
             <h2 class="resume__subtitle" id="work-title">Arbetslivserfarenhet</h2>
             <ol class="timeline">
                 <li class="timeline__item">
-                    <h3 class="timeline__title">Undersköterska på ett äldreboende i Borlänge</h3>
-                    <p class="timeline__date"><time datetime="2017">2017</time>–<time datetime="2026">2026</time></p>
-                    <p class="timeline__text">Jag använde journalsystem varje dag och såg hur svåra dåliga system kan vara.</p>
+                    <h3 class="timeline__title">Kundtjänstmedarbetare, telefonsupport</h3>
+                    <p class="timeline__date"><time datetime="2022">2022</time>–<time datetime="2026">2026</time></p>
+                    <p class="timeline__text">Jag hjälpte kunder med frågor om deras konton och lärde mig att förklara tekniska saker på ett enkelt sätt.</p>
                 </li>
                 <li class="timeline__item">
-                    <h3 class="timeline__title">Sommarjobb på ett café</h3>
-                    <p class="timeline__date"><time datetime="2015">2015</time></p>
-                    <p class="timeline__text">Kassa och kundservice under högsäsong.</p>
+                    <h3 class="timeline__title">Ledare på sommarläger</h3>
+                    <p class="timeline__date"><time datetime="2021">2021</time></p>
+                    <p class="timeline__text">Jag ansvarade för en grupp barn och planerade dagens aktiviteter tillsammans med de andra ledarna.</p>
                 </li>
             </ol>
         </section>
@@ -73,22 +73,20 @@
 
     <footer class="site-footer">
         <address class="site-footer__address">
-            Ms Y<br>
-            <a class="site-footer__link" href="mailto:ms.y@example.com">ms.y@example.com</a><br>
-            <a class="site-footer__link" href="https://github.com">Ms Y på GitHub</a><br>
-            <a class="site-footer__link" href="https://www.linkedin.com">Ms Y på LinkedIn</a>
+            Ms X<br>
+            <a class="site-footer__link" href="mailto:ms.x@example.com">ms.x@example.com</a><br>
+            <a class="site-footer__link" href="https://github.com/abdullahi75443218-cloud/portfolio-grupp-16">Koden till portfolion på GitHub</a><br>
+            <a class="site-footer__link" href="https://www.linkedin.com">Ms X på LinkedIn</a>
         </address>
 
         <!-- JS: När man klickar på knappen ska e-postadressen kopieras.
              ACTION: copy-email, DATA: data-email, TARGET: copy-status -->
-        <button type="button" class="site-footer__action"
-                data-js-action="copy-email"
-                data-email="ms.y@example.com">
+        <button type="button" class="site-footer__action" data-js-action="copy-email" data-email="ms.x@example.com">
             Kopiera e-postadressen
         </button>
         <p class="site-footer__status" data-js-target="copy-status" aria-live="polite"></p>
 
-        <p class="site-footer__copyright">© 2026 Ms Y</p>
+        <p class="site-footer__copyright">© 2026 Ms X</p>
     </footer>
 </body>
 </html>
