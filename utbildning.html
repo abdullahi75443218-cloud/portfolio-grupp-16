@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utbildning och erfarenhet – Ms Y, blivande UX-designer</title>
+    <meta name="description" content="Läs om utbildningen och arbetslivserfarenheten som Ms Y har inom webbutveckling och vård.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehållet</a>
+
+    <header class="site-header">
+        <p class="site-header__name">Ms Y</p>
+
+        <!-- JS: När man klickar på Meny ska menylistan visas eller döljas (mobil).
+             ACTION: toggle-menu, DATA: data-menu-name, TARGET: nav-list -->
+        <button type="button" class="main-nav__toggle"
+                aria-expanded="true" aria-controls="nav-list"
+                data-js-action="toggle-menu"
+                data-menu-name="main">
+            Meny
+        </button>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+            <ul class="main-nav__list" id="nav-list" data-js-target="nav-list">
+                <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="projekt.html">Projekt</a></li>
+                <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="utbildning.html" aria-current="page">Utbildning och erfarenhet</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="referenser.html">Referenser</a></li>
+                <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="resume">
+        <h1 class="resume__title">Utbildning och erfarenhet</h1>
+
+        <section class="resume__section" aria-labelledby="education-title">
+            <h2 class="resume__subtitle" id="education-title">Utbildning</h2>
+            <ol class="timeline">
+                <li class="timeline__item">
+                    <h3 class="timeline__title">Webbutveckling, distans</h3>
+                    <p class="timeline__date"><time datetime="2026">2026</time>–<time datetime="2029">2029</time></p>
+                    <p class="timeline__text">Jag läser HTML, CSS, JavaScript och tillgänglighet.</p>
+                </li>
+                <li class="timeline__item">
+                    <h3 class="timeline__title">Vård- och omsorgsprogrammet, gymnasiet</h3>
+                    <p class="timeline__date"><time datetime="2014">2014</time>–<time datetime="2017">2017</time></p>
+                    <p class="timeline__text">Gav mig grunden i att bemöta människor med olika behov.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="resume__section" aria-labelledby="work-title">
+            <h2 class="resume__subtitle" id="work-title">Arbetslivserfarenhet</h2>
+            <ol class="timeline">
+                <li class="timeline__item">
+                    <h3 class="timeline__title">Undersköterska på ett äldreboende i Borlänge</h3>
+                    <p class="timeline__date"><time datetime="2017">2017</time>–<time datetime="2026">2026</time></p>
+                    <p class="timeline__text">Jag använde journalsystem varje dag och såg hur svåra dåliga system kan vara.</p>
+                </li>
+                <li class="timeline__item">
+                    <h3 class="timeline__title">Sommarjobb på ett café</h3>
+                    <p class="timeline__date"><time datetime="2015">2015</time></p>
+                    <p class="timeline__text">Kassa och kundservice under högsäsong.</p>
+                </li>
+            </ol>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <address class="site-footer__address">
+            Ms Y<br>
+            <a class="site-footer__link" href="mailto:ms.y@example.com">ms.y@example.com</a><br>
+            <a class="site-footer__link" href="https://github.com">Ms Y på GitHub</a><br>
+            <a class="site-footer__link" href="https://www.linkedin.com">Ms Y på LinkedIn</a>
+        </address>
+
+        <!-- JS: När man klickar på knappen ska e-postadressen kopieras.
+             ACTION: copy-email, DATA: data-email, TARGET: copy-status -->
+        <button type="button" class="site-footer__action"
+                data-js-action="copy-email"
+                data-email="ms.y@example.com">
+            Kopiera e-postadressen
+        </button>
+        <p class="site-footer__status" data-js-target="copy-status" aria-live="polite"></p>
+
+        <p class="site-footer__copyright">© 2026 Ms Y</p>
+    </footer>
+</body>
+</html>
